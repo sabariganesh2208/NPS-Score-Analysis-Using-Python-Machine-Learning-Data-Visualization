@@ -178,4 +178,5 @@ Data Science Project | Python | Machine Learning | Customer Analytics
 
 ---
 
-*This project is for learning and portfolio demonstration. Results depend on the dataset supplied when the notebook is run.*
+
+
