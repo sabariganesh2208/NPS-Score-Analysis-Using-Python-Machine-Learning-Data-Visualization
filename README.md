@@ -172,7 +172,7 @@ NPS-Score-Analysis/
 
 ## Author
 
-**Your Name**
+**SABARI GANESH**
 
 Data Science Project | Python | Machine Learning | Customer Analytics
 
